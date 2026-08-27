@@ -1,0 +1,21 @@
+{
+  "name": "rpa-tools",
+  "interface": {
+    "displayName": "RPA Tools"
+  },
+  "plugins": [
+    {
+      "name": "research-ppt-assistant",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/YOUR_NAME/research-ppt-assistant.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
